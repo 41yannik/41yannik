@@ -22,7 +22,7 @@ Vision-language pipeline that describes in-cabin videos and makes them searchabl
 
 - [Who lives where, and who disappears?](https://github.com/41yannik/muroswoche-japan-ocean-dataviz): 109 shark species off Japan as LEDs on a laser-cut seabed model, Muros Week Tokyo 2026
 - [From Track to Toll](https://github.com/41yannik/Ocean-Data-Visualisation) · [live](https://ozeanvisualisierung.yannik-h-huber.de): interactive data story on Pacific cyclones, D3 and Python
-- [Air-Writing Recognition](https://github.com/41yannik/GestureRecognitionMPT) · [demo](https://huggingface.co/spaces/41yannik/air-writing-recognition) · [model](https://huggingface.co/41yannik/air-writing-hmm): letters written in the air, one HMM per letter, 92 % accuracy
+- [Gesture Recognition](https://github.com/41yannik/GestureRecognitionMPT) · [demo](https://huggingface.co/spaces/41yannik/air-writing-recognition) · [model](https://huggingface.co/41yannik/air-writing-hmm): letters written in the air with the index finger, recognised by one HMM per letter, 92 % accuracy
 - [Particle Life](https://github.com/41yannik/Particle-Life): particle simulator, 127x faster physics with spatial hashing and Numba
 - [ActNow](https://github.com/41yannik/ActNow): volunteer matching platform with swipe discovery, SvelteKit and Supabase
 
