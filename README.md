@@ -7,19 +7,24 @@ Data Science & AI student at Hochschule Düsseldorf, co-founder of [Düsseldorfe
 **[AI Session Monitor](https://github.com/41yannik/AISM)** · [website](https://aisessionmonitor.yannik-h-huber.de) · [v0.1.0](https://github.com/41yannik/AISM/releases/tag/v0.1.0)\
 macOS menu-bar app that shows which AI coding sessions are working, waiting or done. Open source, Swift.
 
-**InnerLayer**\
-Connects company AI to the company's own documents through an MCP server. Answers with sources, data stays in house.
+**Detection System**\
+Theft detection for small shops: live pose estimation, object detection and a basket per person across several cameras. Runs locally and keeps only skeleton keypoints, no images. Own PyTorch port of ST-GCN++, fine-tuned RF-DETR. Course project at HSD with a mini-paper for KI-CON, January 2027. Repository private for now.
 
-**[From Track to Toll](https://github.com/41yannik/Ocean-Data-Visualisation)** · [live](https://ozeanvisualisierung.yannik-h-huber.de) · [data](https://www.kaggle.com/datasets/yannik41/pacific-cyclones-vs-people-affected-2005-2023)\
-Interactive data story on Pacific cyclones and who suffers most. D3, Python.
+## Internships
 
-**[Who lives where, and who disappears?](https://github.com/41yannik/muroswoche-japan-ocean-dataviz)**\
-109 shark species off Japan as LEDs on a laser-cut seabed model. Muros Week Tokyo 2026.
+**Profection** (HSD practice project, summer 2026)\
+Cross-selling prototype for the sales team, built from CRM data.
 
-**[Air-Writing Recognition](https://github.com/41yannik/GestureRecognitionMPT)** · [demo](https://huggingface.co/spaces/41yannik/air-writing-recognition) · [model](https://huggingface.co/41yannik/air-writing-hmm)\
-Letters written in the air, recognised live by one HMM per letter. 92 % accuracy, team project.
+**Aptiv** (HSD practice project, summer 2026)\
+Vision-language pipeline that describes in-cabin videos and makes them searchable in plain language.
 
-More: [Particle Life](https://github.com/41yannik/Particle-Life) · [ActNow](https://github.com/41yannik/ActNow) · VLM in-cabin pipeline (Aptiv practice project)
+## More projects
+
+- [Who lives where, and who disappears?](https://github.com/41yannik/muroswoche-japan-ocean-dataviz): 109 shark species off Japan as LEDs on a laser-cut seabed model, Muros Week Tokyo 2026
+- [From Track to Toll](https://github.com/41yannik/Ocean-Data-Visualisation) · [live](https://ozeanvisualisierung.yannik-h-huber.de): interactive data story on Pacific cyclones, D3 and Python
+- [Air-Writing Recognition](https://github.com/41yannik/GestureRecognitionMPT) · [demo](https://huggingface.co/spaces/41yannik/air-writing-recognition) · [model](https://huggingface.co/41yannik/air-writing-hmm): letters written in the air, one HMM per letter, 92 % accuracy
+- [Particle Life](https://github.com/41yannik/Particle-Life): particle simulator, 127x faster physics with spatial hashing and Numba
+- [ActNow](https://github.com/41yannik/ActNow): volunteer matching platform with swipe discovery, SvelteKit and Supabase
 
 ## Stack
 
