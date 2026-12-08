@@ -26,6 +26,11 @@ Vision-language pipeline that describes in-cabin videos and makes them searchabl
 - [Particle Life](https://github.com/41yannik/Particle-Life): particle simulator, 127x faster physics with spatial hashing and Numba
 - [ActNow](https://github.com/41yannik/ActNow): volunteer matching platform with swipe discovery, SvelteKit and Supabase
 
+## Contributions
+
+- [22wayan/GestureRecognitionMPT](https://github.com/22wayan/GestureRecognitionMPT/pulls?q=is%3Apr+is%3Amerged+author%3A41yannik): 20 merged pull requests in a five-person team project, from the MediaPipe hand detector to HMM training and live recognition
+- [sorassword/agentic-workshop](https://github.com/sorassword/agentic-workshop/pulls?q=is%3Apr+is%3Amerged+author%3A41yannik): final workshop materials, November 2026
+
 ## Stack
 
 Python · TypeScript · Swift · MCP · PyTorch · D3 · SvelteKit · Next.js · Claude Code · Codex
